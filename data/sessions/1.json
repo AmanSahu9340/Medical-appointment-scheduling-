@@ -1,0 +1,50 @@
+[
+  {
+    "role": "user",
+    "content": "hi"
+  },
+  {
+    "role": "assistant",
+    "content": "Hello! How can I assist you today at HealthCare Plus Clinic? \ud83d\ude0a"
+  },
+  {
+    "role": "user",
+    "content": "my name is aman sahu and i want to book an appointment"
+  },
+  {
+    "role": "assistant",
+    "content": "Hello Aman! I'd be happy to help you book your appointment. Could you please tell me the reason for your visit? \ud83d\ude0a"
+  },
+  {
+    "role": "user",
+    "content": "my reason is to get a general consultantion"
+  },
+  {
+    "role": "assistant",
+    "content": "Great, thanks for letting me know you need a General Consultation, Aman! Could you please tell me your preferred date and time for the appointment? \ud83d\ude0a"
+  },
+  {
+    "role": "user",
+    "content": "2025-11-07 , 1:30 PM"
+  },
+  {
+    "role": "assistant",
+    "content": "Thank you for providing your preferred appointment date and time, Aman! I have noted that you would like an appointment on November 7, 2025, at 1:30 PM. Now, I just need a few more details to complete your booking. Could you please provide your email address? \ud83d\ude0a"
+  },
+  {
+    "role": "user",
+    "content": "aman@gmail.com"
+  },
+  {
+    "role": "assistant",
+    "content": "Thank you for providing your email address, Aman! We're almost set. Could you please confirm your phone number so we can complete the booking for your General Consultation on November 7, 2025, at 1:30 PM? \ud83d\ude0a"
+  },
+  {
+    "role": "user",
+    "content": "9340-389493"
+  },
+  {
+    "role": "assistant",
+    "content": "Thank you for providing your phone number, Aman! We have all the information needed to book your General Consultation on November 7, 2025, at 1:30 PM.\n\nI'll just finalize everything and confirm your appointment shortly. \ud83d\ude0a"
+  }
+]

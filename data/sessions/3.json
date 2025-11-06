@@ -1,0 +1,10 @@
+[
+  {
+    "role": "user",
+    "content": "9:00AM"
+  },
+  {
+    "role": "assistant",
+    "content": "Hello! How can I assist you today at HealthCare Plus Clinic?"
+  }
+]

@@ -1,0 +1,95 @@
+{
+  "clinic_details": {
+    "name": "HealthCare Plus Clinic",
+    "address": "123 Medical Center Drive, Suite 200, New York, NY 10001",
+    "phone": "+1-555-123-4567",
+    "email": "info@healthcareplus.com",
+    "hours": {
+      "monday_friday": "8:00 AM - 6:00 PM",
+      "saturday": "9:00 AM - 2:00 PM",
+      "sunday": "Closed"
+    },
+    "directions": "Located in the Medical Center Plaza, accessible via Route 9. Take exit 12 and turn left on Medical Drive.",
+    "parking": "Free parking available in the adjacent parking garage. Entrance on Medical Drive. Validate your ticket at the front desk for 2 hours free parking."
+  },
+  "insurance_billing": {
+    "accepted_insurance": [
+      "Blue Cross Blue Shield",
+      "Aetna",
+      "Cigna",
+      "UnitedHealthcare",
+      "Medicare",
+      "Medicaid",
+      "Humana"
+    ],
+    "payment_methods": [
+      "Cash",
+      "Credit/Debit Cards",
+      "Health Savings Account (HSA)",
+      "Flexible Spending Account (FSA)",
+      "Payment plans available"
+    ],
+    "billing_policy": "Payment is due at time of service. We will bill your insurance and you are responsible for any copay, deductible, or non-covered services. We offer payment plans for balances over $200."
+  },
+  "visit_preparation": {
+    "first_visit_documents": [
+      "Photo ID (driver's license or passport)",
+      "Insurance card (front and back)",
+      "List of current medications",
+      "Medical history form (can be filled online)",
+      "Referral letter if required by insurance"
+    ],
+    "what_to_bring": [
+      "Insurance information",
+      "List of allergies",
+      "Previous test results or imaging",
+      "List of questions for the doctor"
+    ],
+    "arrival_time": "Please arrive 15 minutes before your scheduled appointment to complete check-in."
+  },
+  "policies": {
+    "cancellation_policy": "Please provide at least 24 hours notice if you need to cancel or reschedule. Late cancellations or no-shows may result in a $50 fee.",
+    "late_arrival_policy": "If you arrive more than 15 minutes late, we may need to reschedule your appointment to avoid delays for other patients.",
+    "covid_protocols": "Masks are optional. If you have COVID-19 symptoms, please call us before arriving. We offer telehealth appointments for non-emergency concerns."
+  },
+  "appointment_types": {
+    "general_consultation": {
+      "duration": "30 minutes",
+      "description": "Standard medical consultation for general health concerns, symptoms evaluation, and routine care"
+    },
+    "followup": {
+      "duration": "15 minutes",
+      "description": "Follow-up visit to review test results, check progress, or continue ongoing treatment"
+    },
+    "physical_exam": {
+      "duration": "45 minutes",
+      "description": "Comprehensive physical examination including vital signs, health screening, and preventive care"
+    },
+    "specialist_consultation": {
+      "duration": "60 minutes",
+      "description": "Extended consultation for complex conditions requiring specialist evaluation"
+    }
+  },
+  "common_questions": [
+    {
+      "question": "Do you accept walk-ins?",
+      "answer": "We primarily operate by appointment to minimize wait times. However, we do accept walk-ins based on availability. Call ahead to check current wait times."
+    },
+    {
+      "question": "Do you offer telehealth appointments?",
+      "answer": "Yes, we offer telehealth appointments for non-emergency consultations, follow-ups, and prescription refills. Book through our online portal or call us."
+    },
+    {
+      "question": "What if I need urgent care?",
+      "answer": "For urgent but non-emergency issues, call us first. We'll try to accommodate same-day appointments. For emergencies, please call 911 or visit the nearest ER."
+    },
+    {
+      "question": "How do I get my prescription refilled?",
+      "answer": "Call our office or use the patient portal to request refills. Please allow 48 hours for processing. Some medications may require an appointment."
+    },
+    {
+      "question": "Can I request a specific doctor?",
+      "answer": "Yes, you can request a specific provider when booking. If your preferred doctor is not available, we can schedule with another qualified provider or wait for their next availability."
+    }
+  ]
+}
